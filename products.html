@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สินค้าทั้งหมด | PHRAE LOCAL SHOP</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <a class="logo" href="index.html">PHRAE <span>LOCAL SHOP</span></a>
+    <nav>
+        <a href="index.html">หน้าแรก</a>
+        <a class="active" href="products.html">สินค้าทั้งหมด</a>
+        <a href="cart.html">ตะกร้า 🛒 <span id="cart-count">0</span></a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <p class="eyebrow">OUR COLLECTION</p>
+    <h1>สินค้าชุมชนเมืองแพร่</h1>
+    <p>เลือกชมผลิตภัณฑ์ท้องถิ่นที่มีเอกลักษณ์</p>
+</section>
+
+<section class="section">
+    <div class="filter-row">
+        <input type="text" id="search-input" placeholder="ค้นหาสินค้า...">
+        <select id="category-filter">
+            <option value="ทั้งหมด">สินค้าทุกประเภท</option>
+            <option value="ผ้าหม้อห้อม">ผ้าหม้อห้อม</option>
+            <option value="ผลิตภัณฑ์ไม้สัก">ผลิตภัณฑ์ไม้สัก</option>
+            <option value="ของฝากเมืองแพร่">ของฝากเมืองแพร่</option>
+        </select>
+    </div>
+
+    <div class="product-grid" id="all-products"></div>
+</section>
+
+<footer>
+    <h2>PHRAE LOCAL SHOP</h2>
+    <p>ร้านค้าออนไลน์สินค้าชุมชนเมืองแพร่</p>
+    <small>© 2026 PHRAE LOCAL SHOP</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
